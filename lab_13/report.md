@@ -113,7 +113,7 @@ https://acoustic-watch-lab13-api-0eg0.onrender.com
 
 **Frontend Static Site:**
 
-[http://localhost:4200/]
+[https://acoustic-watch-frontend-13.onrender.com]
 
 ## 7. Висновок
 
